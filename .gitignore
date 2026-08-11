@@ -1,0 +1,31 @@
+# Environment & Secrets (NEVER commit API keys)
+.env
+.env.*
+*.env
+
+# Python Virtual Environments & Packages
+.venv/
+venv/
+env/
+Pipfile.lock
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Cache directories
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating System & IDE Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+.idea/

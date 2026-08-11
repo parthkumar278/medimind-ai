@@ -1,0 +1,25 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langchain = "*"
+pypdf = "*"
+numpy = "*"
+langchain-text-splitters = "*"
+langchain-classic = "*"
+langchain-huggingface = "*"
+langchain-community = "*"
+faiss-cpu = "*"
+sentence-transformers = "*"
+transformers = "*"
+torch = "*"
+accelerate = "*"
+langchain-openai = "*"
+streamlit = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"
